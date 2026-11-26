@@ -105,7 +105,7 @@ export function dailyArea(points, daysInMonth, width = 560, height = 200) {
       <path d="${area}" class="area-fill" />
       <path d="${line}" class="area-line" />
       <circle cx="${x(last.day).toFixed(1)}" cy="${y(last.total).toFixed(1)}" r="4" class="area-dot" />
-      <text x="${pad.left}" y="${height - 6}" class="axis-label">Day 1</text>
+      <text x="${pad.left + 16}" y="${height - 6}" class="axis-label">Day 1</text>
       <text x="${width - pad.right}" y="${height - 6}" class="axis-label end">Day ${daysInMonth}</text>
       <text x="${pad.left + 2}" y="${pad.top + 4}" class="axis-value">${fmtMoneyShort(max)}</text>
     </svg>`;
@@ -123,7 +123,7 @@ export function goalRing(ratio, size = 92) {
   const c = 2 * Math.PI * r;
   const filled = clamp(ratio, 0, 1) * c;
   return `
-    <svg class="ring" viewBox="0 0 ${size} ${size}" role="img" aria-label="${Math.round(ratio * 100)} percent saved">
+    <svg class="ring" width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${Math.round(ratio * 100)} percent saved">
       <circle cx="${size / 2}" cy="${size / 2}" r="${r}" class="ring-track" />
       <circle cx="${size / 2}" cy="${size / 2}" r="${r}" class="ring-fill"
         stroke-dasharray="${filled.toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 ${size / 2} ${size / 2})" />

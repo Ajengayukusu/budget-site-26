@@ -309,7 +309,7 @@ a { color: var(--green); }
 .goal-figures strong { color: var(--green); font-size: 1.2rem; }
 .goal-top p { margin: 0.15rem 0; }
 .goal-add { display: flex; gap: 0.7rem; align-items: flex-end; flex-wrap: wrap; }
-.ring { flex: none; }
+.ring { flex: none; width: 92px; height: 92px; }
 .ring-track { fill: none; stroke: var(--green-soft); stroke-width: 9; }
 .ring-fill { fill: none; stroke: var(--green); stroke-width: 9; stroke-linecap: round; }
 .ring-text { text-anchor: middle; font-size: 1.05rem; font-weight: 700; fill: var(--ink); }
